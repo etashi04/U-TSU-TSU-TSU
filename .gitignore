@@ -10,3 +10,7 @@ tools/
 src/**/bin/
 src/**/obj/
 
+
+# Rebuild output and private binary inputs
+/build/modern/
+/installer/modern/assets/

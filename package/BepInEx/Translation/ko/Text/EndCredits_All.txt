@@ -1,6 +1,6 @@
 ﻿キャラクターデザイン\n\nMINGO=캐릭터 디자인\n\nMINGO
 企画・シナリオ\n\nNICCHO\nMINGO=기획·시나리오\n\nNICCHO\nMINGO
-うつらうつらと\nつつうらうらと=꾸벅꾸벅\n온 동네를
+うつらうつらと\nつつうらうらと=꾸벅꾸벅\n방방곡곡
 背景デザイン\n\nNICCHO=배경 디자인\n\nNICCHO
 グラフィック・演出\n\nNICCHO\nMINGO=그래픽·연출\n\nNICCHO\nMINGO
 プログラム\n\nNICCHO\nMINGO=프로그래밍\n\nNICCHO\nMINGO
