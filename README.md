@@ -2,7 +2,7 @@
 
 Steam판 **UTSUTSUTSU** 비공식 한국어 패치 저장소입니다.
 
-현재 정식 배포 버전은 `v1.0.1`이며 Steam 앱 ID `4423590`, 게임 빌드 `25706167`, Windows x64 환경에서 확인했습니다.
+현재 정식 배포 버전은 `v1.0.2`이며 Steam 앱 ID `4423590`, 게임 빌드 `27463044`, Windows x64 환경에서 확인했습니다.
 
 [Steam 공식 상점](https://store.steampowered.com/app/4423590/)
 
@@ -13,15 +13,15 @@ Steam판 **UTSUTSUTSU** 비공식 한국어 패치 저장소입니다.
 
 [최신 릴리스](https://github.com/etashi04/U-TSU-TSU-TSU/releases/latest)에서 다운로드할 수 있습니다.
 
-- `UTSUTSUTSU_Korean_Patch_v1.0.1.zip`: GUI 설치기를 통한 자동 설치·원본 복구
-- `UTSUTSUTSU_Korean_Patch_Manual_v1.0.1.zip`: 게임 실행 파일이 있는 폴더에 직접 복사
+- `UTSUTSUTSU_Korean_Patch_v1.0.2.zip`: GUI 설치기를 통한 자동 설치·원본 복구
+- `UTSUTSUTSU_Korean_Patch_Manual_v1.0.2.zip`: 게임 실행 파일이 있는 폴더에 직접 복사
 - `SHA256SUMS.txt`: 배포 ZIP 무결성 확인용 체크섬
 
 ## 자동 설치
 
 0. 게임을 종료한 상태에서 진행해 주세요.
 1. 자동 설치 ZIP을 모두 압축 해제합니다.
-2. `꾸벅꾸벅 방방곡곡 한국어 패치 v1.0.1.exe`를 실행합니다.
+2. `꾸벅꾸벅 방방곡곡 한국어 패치 v1.0.2.exe`를 실행합니다.
 3. 자동으로 찾은 게임 경로를 확인하고 **검사 → 한국어 패치 설치**를 누릅니다. 경로를 찾지 못하면 `UTSUTSUTSU.exe`가 있는 폴더를 직접 선택합니다.
 4. 완료 후 Steam에서 게임을 실행합니다.
 
